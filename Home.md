@@ -12,6 +12,7 @@ Run SQL queries just like on SQL Developer or Toad.
 
 Export results of the query easily into CSV files.
 
+![](http://gifyu.com/images/export168e6.gif)
 
 
 Currently, only **HCM cloud** is supported. More instances will be added soon.
